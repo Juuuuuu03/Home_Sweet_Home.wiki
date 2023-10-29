@@ -12,7 +12,7 @@ https://user-images.githubusercontent.com/144187711/278895286-d48d4475-b8c0-42ef
 
 3. 부산공공데이터포털에 들어가서 부산광역시 구군 장례시설 현황을 다운받습니다. (SHP 파일)
 
-[(데이터셋 캡쳐)](https://user-images.githubusercontent.com/144187711/278896877-525835a1-114a-4035-92f2-120e41ee5c48.jpg)
+(https://user-images.githubusercontent.com/144187711/278896877-525835a1-114a-4035-92f2-120e41ee5c48.jpg)
 
 4. QGIS에 4번 데이터를 추가합니다. 
 
