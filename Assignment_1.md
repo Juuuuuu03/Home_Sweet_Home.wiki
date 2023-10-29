@@ -20,6 +20,8 @@ https://user-images.githubusercontent.com/144187711/278896888-d0489d78-0d55-421f
 
 5. 미리 받아놓은 부산시 지도도 추가합니다.
 
+https://user-images.githubusercontent.com/144187711/278896895-b00bf5fb-96fb-4887-b57d-e2e49140d732.jpg
+
 6. 상단의 레이어에 들어가 지리 참조자를 들어갑니다. 그리고 그림 파일을 불러온 후 GCP를 10개 찍습니다.
 
 7. GCP 10개를 바탕으로 지오레퍼런싱을 실행한 후 투명도를 낮추어 마무리합니다.
