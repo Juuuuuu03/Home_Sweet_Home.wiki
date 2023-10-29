@@ -24,6 +24,8 @@ https://user-images.githubusercontent.com/144187711/278896895-b00bf5fb-96fb-4887
 
 6. 상단의 레이어에 들어가 지리 참조자를 들어갑니다. 그리고 그림 파일을 불러온 후 GCP를 10개 찍습니다.
 
+https://user-images.githubusercontent.com/144187711/278896898-2969dc51-2c1d-4ff6-a69a-8519d1bf9bfb.jpg
+
 7. GCP 10개를 바탕으로 지오레퍼런싱을 실행한 후 투명도를 낮추어 마무리합니다.
 
 
