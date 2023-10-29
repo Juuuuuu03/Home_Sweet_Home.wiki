@@ -28,7 +28,7 @@ https://user-images.githubusercontent.com/144187711/278896898-2969dc51-2c1d-4ff6
 
 7. GCP 10개를 바탕으로 지오레퍼런싱을 실행한 후 투명도를 낮추어 마무리합니다.
 
-
+https://user-images.githubusercontent.com/144187711/278896901-5ae9821e-b218-4045-ae8c-1cdac1ce6ae3.jpg
 
 애초에 경계 파일과 open street map 부터 미세한 차이가 있었기 때문에, 정확하게 수행하는 것은 무리일 것이라 짐작했습니다. 
 정확한 위치를 찾아서 참고하는 것이 아닌 분포 양상을 보는 것이 소기의 목적이었던만큼 이 정도로 만족하며 이만 글을 마치겠습니다.
