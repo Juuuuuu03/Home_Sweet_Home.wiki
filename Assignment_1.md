@@ -16,6 +16,8 @@ https://user-images.githubusercontent.com/144187711/278895286-d48d4475-b8c0-42ef
 
 4. QGIS에 4번 데이터를 추가합니다. 
 
+https://user-images.githubusercontent.com/144187711/278896888-d0489d78-0d55-421f-a0fa-b5ecf38537b1.jpg
+
 5. 미리 받아놓은 부산시 지도도 추가합니다.
 
 6. 상단의 레이어에 들어가 지리 참조자를 들어갑니다. 그리고 그림 파일을 불러온 후 GCP를 10개 찍습니다.
