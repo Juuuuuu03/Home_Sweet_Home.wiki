@@ -4,6 +4,8 @@
 
 1. 국가 공간 정보 포털  - 오픈 마켓에서 행정구역 시군구 경계를 들어가 부산 지역을 다운 받았습니다. 
 
+https://user-images.githubusercontent.com/144187711/278895258-585206fe-b096-4a50-bb80-b6c75952d7fb.jpg
+
 2. 좌표계를 설정하고 OpenStreet Map을 켰습니다.
 
 (좌표계 인터페이스 사진) 
